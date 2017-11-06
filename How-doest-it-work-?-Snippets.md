@@ -1,4 +1,4 @@
-Like I said in [How doest it work ?](https://github.com/pwasilewski/Case360-editor/wiki/How-does-it-works-%3F), I copied the java snippet file and adapt it.
+Like I said in [How doest it work ?](https://github.com/pwasilewski/Case360-editor/wiki/How-does-it-works-%3F), I copied the java snippet file and adapted it.
 
 What I learned when I create my snippet : 
 1. Snippet's name are **unique** : it means that the last snippet will override all the other with the same name.
