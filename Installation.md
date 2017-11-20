@@ -5,7 +5,7 @@ You'll need git and [Tampermonkey](https://tampermonkey.net/).
 ### Tampermonkey
 
 1. Install [Tampermonkey](https://tampermonkey.net/)
-2. When installed, go to this [link](https://openuserjs.org/scripts/pwasilewski/Case360_script_editor), click **Install** and finally confirm the installation.
+2. When installed, go to this [link](https://greasyfork.org/en/scripts/35458-case360-script-editor), click **Install** and finally confirm the installation.
 3. Click on the tampermonkey icon > **Dashboard** and check if the script is **Enable**
 
 ### Ace folder
