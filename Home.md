@@ -3,9 +3,11 @@
 This is a place for users to share tips/feedbacks.
 
 ## Work In Progress
-### v0.4: Show built-in functions in the completer like saveChanges()
+### v0.5: No idea right now
 
 ## Release Notes
+### v0.5: Added all completers I could imagine right now (`optional(...)`, `saveChanges()`, `User.find(...)`, ...)
+
 ### v0.3: Added a first set of completers
 Based on the package, the autocomplete will be filled with all the method in this package.
 
